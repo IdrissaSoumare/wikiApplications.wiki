@@ -1,8 +1,8 @@
 
 1/ Flowgorithm version 3.5.1 from http://www.flowgorithm.org/download/ 
 follow the process for windows 64 -bit 
-for upgrade go to the website and watch what's available.
 Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts.
+to update click on the icon 'help' --> check plugins.
 
 2/ Visual Studio Code version 16.11.30
 follow the process clicking vs code for windows
