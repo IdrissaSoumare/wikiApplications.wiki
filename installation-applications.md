@@ -34,8 +34,7 @@ StarUML is a software engineering tool for system modeling using the Unified Mod
 for download the plugins, go to the icon "help" --> check for updates.
 
 8/ DBeaver version 23.2.1 from https://dbeaver.io/download/ and choose 'windows installer'
-DBeaver is a SQL client software application and a database administration tool. For relational databases it uses the JDBC application programming interface (API) to interact with databases via a JDBC driver. For other databases (NoSQL) it uses proprietary database drivers.
-for download the plugins, go to the icon "help" --> check for updates.
+DBeaver is a SQL client software application and a database administration tool. For relational databases it uses the JDBC application programming interface for download the plugins, go to the icon "help" --> check for updates.
 
 9/ Git version 2.42.0.2 from https://git-scm.com/download/win and choose the download for 64 bits
 Git is a version control system used for tracking changes in computer files. It is generally used for source code management in software development.
@@ -47,7 +46,15 @@ Putty is a free and open-source terminal emulator, serial console and network fi
 FileZilla is a free, open source file transfer protocol (FTP) software tool that allows users to set up FTP servers or connect to other FTP servers in order to exchange files.
 for download the plugins, click on the interrogation point --> search updates
 
-12/
+12/ VirtualBox
+
+13/ Vagrant version 2.3.7 from https://developer.hashicorp.com/vagrant/downloads.
+Vagrant is a tool for building and managing virtual machine environments in a single workflow.
+
+14/ Draw IO version 22.0.2 from https://www.drawio.com/.
+diagrams.net (previously draw.io) is a cross-platform graph drawing software developed in HTML5 and JavaScript.
+for download the plugins, go to the icon "help" --> check for updates.
+
 
  
 
