@@ -2,12 +2,12 @@
 1/ Flowgorithm version 3.5.1 from http://www.flowgorithm.org/download/ 
 follow the process for windows 64 -bit 
 Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts.
-to update click on the icon 'help' --> check plugins.
+to update click on the icon 'help' --> check for updates.
 
 2/ Visual Studio Code version 16.11.30
 follow the process clicking vs code for windows
 difficulties : choose the additional tasks.
-to update, go the website.
+to update click on the icon 'help' --> check for updates.
 you can see extensions on the website or install it on the application directly.
 Visual Studio Code is a streamlined code editor with support for development operations like debugging, task running, and version control. 
 
@@ -54,6 +54,8 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 14/ Draw IO version 22.0.2 from https://www.drawio.com/.
 diagrams.net (previously draw.io) is a cross-platform graph drawing software developed in HTML5 and JavaScript.
 for download the plugins, go to the icon "help" --> check for updates.
+
+
 
 
  
